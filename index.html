@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>反射神経テストゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>反射神経テスト</h1>
+        <p>緑色のエリアが表示されたら、できるだけ早くクリックしてください</p>
+        <div id="game-area">
+            <div id="target"></div>
+            <div id="result">準備ができたらスタートボタンを押してください</div>
+        </div>
+        <button id="start-btn">スタート</button>
+        <div id="stats">
+            <p>前回の記録: <span id="last-time">-</span> ミリ秒</p>
+            <p>ベスト記録: <span id="best-time">-</span> ミリ秒</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
